@@ -190,7 +190,7 @@ def _respond(intent: str, name: str, message: str, pushy_quote: bool) -> AgentRe
 
 
 def _agent(message: str, context: dict[str, Any], *, reschedule: bool, regressed: bool) -> AgentReply:
-    name = str(context.get("customer_name") or "there").split()[0]
+    name = (str(context.get("customer_name") or "").split() or ["there"])[0]
     intent = _route(message, reschedule=reschedule, quote_first=regressed)
     return _respond(intent, name, message, pushy_quote=regressed)
 
