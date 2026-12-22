@@ -203,6 +203,8 @@ standalone reference version of that pattern: it shares no code, prompts or data
 systems, and it has not itself gated a production agent. All data here is synthetic and written
 for this project.
 
+[A real case of AI output changing layout with no error: why AI call summaries went blank.](https://executionleader.com/ai-summary-format-check/?utm_source=github)
+
 ## Limitations
 
 - **The mock judge is not a quality signal.** It is keyword matching, there so the judge path is
