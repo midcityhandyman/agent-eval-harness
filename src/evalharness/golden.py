@@ -23,7 +23,7 @@ EXPECT_KEYS = {
     "actions_forbidden",
     "max_words",
 }
-ID_PATTERN = re.compile(r"^[a-z0-9][a-z0-9-]*$")
+ID_PATTERN = re.compile(r"^[a-z0-9][a-z0-9-]*\Z")
 
 
 class GoldenSetError(ValueError):
